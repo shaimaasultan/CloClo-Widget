@@ -51,7 +51,7 @@
          explicit, pinned and signed files by PrepareLlamaRuntime below; its
          own build target would copy every CPU variant into runtimes\. -->
     <PackageReference Include="LLamaSharp" Version="0.30.0" />
-    <PackageReference Include="LLamaSharp.Backend.Cpu" Version="0.30.0" GeneratePathProperty="true" ExcludeAssets="build" />
+    <PackageReference Include="LLamaSharp.Backend.Cpu" Version="1.1.1" GeneratePathProperty="true" ExcludeAssets="build" />
     <!-- The Vulkan llama.cpp set, copied as explicit pinned files into
          llm-gpu\ by PrepareLlamaRuntime and loaded instead of the CPU set
          only on a dedicated GPU (LlmService.EnsureRuntime). -->
